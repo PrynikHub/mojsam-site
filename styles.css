@@ -451,6 +451,73 @@ img {
   }
 }
 
+/* ===== Prices ===== */
+.prices-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+}
+
+@media (min-width: 640px) {
+  .prices-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 960px) {
+  .prices-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+.price-card {
+  background: var(--bg);
+  border: 1px solid var(--glass-border);
+  border-radius: var(--radius);
+  padding: 24px 20px;
+  text-align: center;
+  transition: transform var(--transition), border-color var(--transition);
+}
+
+.price-card:hover {
+  transform: translateY(-2px);
+  border-color: rgba(255, 255, 255, 0.14);
+}
+
+.price-card__icon {
+  width: 52px;
+  height: 52px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(255, 107, 26, 0.12);
+  border-radius: 12px;
+  color: var(--accent);
+  margin: 0 auto 16px;
+}
+
+.price-card__title {
+  font-size: 1rem;
+  font-weight: 600;
+  margin-bottom: 8px;
+  letter-spacing: -0.01em;
+}
+
+.price-card__price {
+  font-size: 1.125rem;
+  font-weight: 700;
+  background: var(--gradient);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.price-card__note {
+  font-size: 0.875rem;
+  color: var(--text-muted);
+  margin-top: 4px;
+}
+
 /* ===== Steps ===== */
 .steps {
   display: flex;
@@ -623,6 +690,20 @@ img {
     justify-content: center;
     white-space: nowrap;
   }
+}
+
+/* ===== Map ===== */
+.map-section__address {
+  text-align: center;
+  font-size: 1.0625rem;
+  color: var(--text-muted);
+  margin: -32px 0 32px;
+}
+
+.map-section__frame {
+  border-radius: var(--radius);
+  overflow: hidden;
+  border: 1px solid var(--glass-border);
 }
 
 /* ===== Footer ===== */
